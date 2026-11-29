@@ -1,0 +1,6 @@
+{
+  "name": "NAQSH — Tradition, Redefined",
+  "description": "High-fashion Indian pret, couture, and heritage discovery e-commerce atelier recontextualizing heirloom weaves for contemporary silhouettes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
